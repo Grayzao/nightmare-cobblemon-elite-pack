@@ -17,6 +17,8 @@ try {
     }
     if ($ServerAddress -match ':(\d+)$' -and [int]$Matches[1] -gt 65535) { throw 'Porta invalida.' }
     Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $npcPack = 'Nightmare NPCs.zip'
+    [IO.Compression.ZipFile]::CreateFromDirectory((Join-Path $src 'npc-resource-pack'), (Join-Path $stage $npcPack))
     $zip = [IO.Compression.ZipFile]::Open($archive, [IO.Compression.ZipArchiveMode]::Create)
     try {
         $files = 'Launcher.ps1','engine.mjs','pack.json','Abrir Launcher.cmd','Nightmare Decidueye - Retrato.ico',
@@ -30,6 +32,7 @@ try {
             }
             $null = [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,$path,$file)
         }
+        $null = [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,(Join-Path $stage $npcPack),$npcPack)
         $config = $zip.CreateEntry('beta.json')
         $writer = [IO.StreamWriter]::new($config.Open())
         try { $writer.Write((@{server=$ServerAddress} | ConvertTo-Json -Compress)) } finally { $writer.Dispose() }

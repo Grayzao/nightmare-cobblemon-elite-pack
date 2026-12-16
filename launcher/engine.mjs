@@ -280,6 +280,46 @@ function serverList(serverAddress) {
   ]);
 }
 
+async function installNpcResources() {
+  const name = 'Nightmare NPCs.zip';
+  const source = join(home, name);
+  if (!existsSync(source)) return;
+  const directory = join(game, 'resourcepacks');
+  const target = join(directory, name);
+  const contents = await readFile(source);
+  await mkdir(directory, { recursive: true });
+  if (!existsSync(target) || !(await readFile(target)).equals(contents)) {
+    const temporary = target + '.' + randomUUID() + '.tmp';
+    try {
+      await writeFile(temporary, contents);
+      await rename(temporary, target);
+    } finally {
+      await rm(temporary, { force: true });
+    }
+  }
+
+  const file = join(game, 'options.txt');
+  const original = existsSync(file) ? await readFile(file, 'utf8') : '';
+  const entry = /^resourcePacks:(.*)$/m.exec(original);
+  const packs = entry ? JSON.parse(entry[1]) : ['vanilla'];
+  if (!Array.isArray(packs) || packs.some(pack => typeof pack !== 'string')) {
+    throw new Error('A lista de pacotes de recursos do Minecraft está inválida.');
+  }
+  const id = 'file/' + name;
+  if (packs.includes(id)) return;
+  packs.push(id);
+  const selection = 'resourcePacks:' + JSON.stringify(packs);
+  const updated = entry ? original.replace(entry[0], selection)
+    : original + (original && !original.endsWith('\n') ? '\n' : '') + selection + '\n';
+  const temporary = file + '.' + randomUUID() + '.tmp';
+  try {
+    await writeFile(temporary, updated);
+    await rename(temporary, file);
+  } finally {
+    await rm(temporary, { force: true });
+  }
+}
+
 async function install() {
   let lock;
   await mkdir(runtime, { recursive: true });
@@ -335,6 +375,7 @@ async function install() {
         await rm(next, { force: true });
       }
     }
+    await installNpcResources();
     await writeFile(join(runtime, 'modpack-ready'), fabricId);
     console.log('Instalação verificada.');
     return { vanilla, fabric, artifacts, client };

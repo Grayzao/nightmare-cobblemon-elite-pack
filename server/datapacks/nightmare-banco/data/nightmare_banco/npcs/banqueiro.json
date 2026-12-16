@@ -1,1 +1,1 @@
-{"names":["Banqueiro do Porto"],"hitbox":"player","canDespawn":false,"battleConfiguration":{"canChallenge":false},"interaction":{"type":"dialogue","dialogue":"nightmare_banco:venda"}}
+{"names":["Banqueiro do Porto"],"hitbox":"player","resourceIdentifier":"nightmare:banqueiro","canDespawn":false,"battleConfiguration":{"canChallenge":false},"interaction":{"type":"dialogue","dialogue":"nightmare_banco:venda"}}
