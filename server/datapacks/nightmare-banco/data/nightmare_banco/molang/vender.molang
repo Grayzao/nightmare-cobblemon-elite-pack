@@ -1,0 +1,29 @@
+t.state = q.player.data();
+t.id = t.state.nm_bank_quote;
+t.expires = t.state.nm_bank_expires;
+t.state.nm_bank_quote = '';
+(q.is_blank(t.id) || q.system_time_millis() > t.expires || !q.run_script('nightmare_banco:validar')) ? {
+    q.player.tell('A oferta expirou ou deixou de ser válida. Peça uma nova cotação.');
+    return 0;
+};
+t.party = q.player.party();
+t.pokemon = t.party.get_pokemon(5);
+t.pokemon.id() != t.id ? {
+    q.player.tell('O Pokémon mudou. Peça uma nova cotação.');
+    return 0;
+};
+t.eco = q.player.economy();
+!t.eco.deposit('impactor', 50, 'impactor:dollars') ? {
+    q.player.tell('O depósito falhou. Seu Pokémon continua na equipe.');
+    return 0;
+};
+!t.party.remove_by_id(t.id) ? {
+    !t.eco.withdraw('impactor', 50, 'impactor:dollars') ? {
+        q.print('[Banco Pokemon] Estorno pendente: ' + q.player.uuid() + ' / ' + t.id);
+    };
+    q.player.tell('A venda foi cancelada.');
+    return 0;
+};
+q.print('[Banco Pokemon] Venda confirmada: ' + q.player.uuid() + ' / ' + t.id + ' / 50 impactor:dollars');
+q.player.tell('Venda concluída. Você recebeu 50 na conta do servidor.');
+return 1;

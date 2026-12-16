@@ -1,0 +1,1 @@
+$spawnnpc $(classe)

@@ -1,12 +1,14 @@
 # Nightmare Cobblemon Elite Group
 
-Beta 1 do launcher Windows para o modpack Nightmare Cobblemon. O pacote usa Minecraft Java 1.21.1, Fabric e Cobblemon 1.8.4.
+Launcher Windows para o modpack Nightmare Cobblemon. O pacote usa Minecraft Java 1.21.1, Fabric e Cobblemon 1.8.4.
 
-O launcher prepara o modpack, oferece perfil offline ou Microsoft via HMCL, salva os ajustes de RAM e resolução e carrega a skin local ao jogar offline. Veja os destaques em [Notas da Beta 1](launcher/Notas%20da%20Versao.txt).
+O launcher prepara o modpack, oferece perfil offline ou Microsoft via HMCL, salva os ajustes de RAM e resolução e carrega a skin local ao jogar offline. Veja as [notas da versão](launcher/Notas%20da%20Versao.txt).
 
 ## Instalar e testar
 
 Baixe **Instalar Nightmare Cobblemon Beta.exe** em **Releases**. O instalador registra o servidor de teste local em `127.0.0.1:25566`. Consulte o [guia do launcher](launcher/README.md) para usar os perfis e a verificação de arquivos.
+
+As instruções de instalação do Banco Pokémon ficam no [guia do servidor](server/README.md).
 
 ## Compilar no Windows
 

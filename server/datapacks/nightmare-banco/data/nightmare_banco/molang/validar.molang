@@ -1,0 +1,28 @@
+t.party = q.player.party();
+t.pokemon = t.party.get_pokemon(5);
+q.player.distance_to_pos(172.5, 71, 456.5) > 10 ? {
+    q.player.tell('Fale com o banqueiro no balcão.');
+    return 0;
+};
+(q.player.in_battle() || t.party.count() <= 1) ? {
+    q.player.tell('Termine a batalha e mantenha pelo menos outro Pokémon na equipe.');
+    return 0;
+};
+q.is_blank(t.pokemon) ? {
+    q.player.tell('Coloque o Pokémon que deseja vender no sexto espaço da equipe.');
+    return 0;
+};
+t.pokemon.id() == q.player.get_starter_uuid() ? {
+    q.player.tell('Seu Pokémon inicial está protegido.');
+    return 0;
+};
+!q.is_blank(t.pokemon.entity()) ? {
+    q.player.tell('Recolha o Pokémon para a Poké Bola antes de vender.');
+    return 0;
+};
+t.item = t.pokemon.held_item();
+!t.item.is_empty() ? {
+    q.player.tell('Retire o item equipado antes de vender.');
+    return 0;
+};
+return 1;
