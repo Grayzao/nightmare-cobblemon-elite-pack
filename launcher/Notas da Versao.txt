@@ -1,4 +1,8 @@
-BETA 1 · NIGHTMARE COBBLEMON
+BETA 2 · NIGHTMARE COBBLEMON
+
+CIDADE DE TESTE
+• Banco Pokémon no warp norte. Use /warp tp norte, coloque o Pokémon no sexto espaço da equipe e fale com o banqueiro para consultar a oferta.
+• A venda de teste paga 50 na moeda do servidor após confirmação.
 
 MODPACK
 • Minecraft Java 1.21.1 com Fabric e Cobblemon 1.8.4.

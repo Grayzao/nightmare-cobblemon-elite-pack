@@ -1,0 +1,64 @@
+{
+  "speakers": {
+    "banco": {
+      "name": "Banqueiro do Porto",
+      "face": "q.npc.face(false);"
+    }
+  },
+  "pages": [
+    {
+      "id": "inicio",
+      "speaker": "banco",
+      "lines": [
+        "O Banco Pokémon compra Pokémon por 50 na moeda do servidor.",
+        "Coloque o Pokémon que deseja oferecer no sexto espaço da equipe."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Consultar oferta",
+            "value": "oferta",
+            "action": "q.run_script('nightmare_banco:oferta') ? q.dialogue.set_page('confirmar') : q.dialogue.close();"
+          },
+          {
+            "text": "Sair",
+            "value": "sair",
+            "action": "q.dialogue.close();"
+          }
+        ]
+      }
+    },
+    {
+      "id": "confirmar",
+      "speaker": "banco",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "t.state = q.player.data(); return 'Vender ' + t.state.nm_bank_label + ' por 50?';"
+        },
+        "A venda é definitiva."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Confirmar venda",
+            "value": "sim",
+            "action": [
+              "q.run_script('nightmare_banco:vender');",
+              "q.dialogue.close();"
+            ]
+          },
+          {
+            "text": "Cancelar",
+            "value": "nao",
+            "action": "t.state = q.player.data(); t.state.nm_bank_quote = ''; q.dialogue.close();"
+          }
+        ]
+      }
+    }
+  ]
+}

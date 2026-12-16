@@ -1,0 +1,17 @@
+[
+  {
+    "name": "cobblemon-npc-extensions-fabric-1.3.0.jar",
+    "url": "https://cdn.modrinth.com/data/6A01IIEn/versions/e2KwfWIp/cobblemon-npc-extensions-fabric-1.3.0.jar",
+    "sha512": "cde994342b57641c15048ce9b61916082e14af615347311ae4bffe00e12741b9a721f17bee21684a8dd0d2159be02eae33b8e98e1c94e8f9cdb95c5b1430277a"
+  },
+  {
+    "name": "matthiesen-core-fabric-2.0.2.jar",
+    "url": "https://cdn.modrinth.com/data/sqEZOmQo/versions/G8RRzn9F/matthiesen-core-fabric-2.0.2.jar",
+    "sha512": "7fb7dfe4088358056b7d48a81a02422c3616425a9cbade5bf95245df35f6e0507012c5613d60252233a90395e68c9fd12a1fc29b0c967ab41b4cae5717426815"
+  },
+  {
+    "name": "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+    "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+    "sha512": "cd9296e78ba969f7aed6e3692aa25eb61c102c79c55ca5f9592576bacaa26feab5d5d48fa30cf07ca852e0f1d42afc4d4558feff69a67b225183d2bc15898cf9"
+  }
+]
