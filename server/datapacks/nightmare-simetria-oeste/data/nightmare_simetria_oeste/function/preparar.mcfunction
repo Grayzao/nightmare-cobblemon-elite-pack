@@ -1,0 +1,1 @@
+execute in minecraft:overworld if data storage nightmare_clinica:build applied if data storage nightmare_rancho:obra aplicada unless data storage nightmare_simetria_oeste:obra concluida run function nightmare_simetria_oeste:carregar
