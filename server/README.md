@@ -31,3 +31,7 @@ O botão **Ver produtos** abre a vitrine com os ícones reais. Selecione um item
 No mapa de teste com o Centro Pokémon e o Rancho já construídos, o datapack `nightmare-simetria-oeste` move o Centro seis blocos ao norte. As duas fachadas ficam a 13 blocos do centro da plataforma e os acessos têm a mesma largura, com faixas de cobre e luminárias espelhadas.
 
 Com o servidor parado e o mundo salvo em backup, compacte `datapacks/nightmare-simetria-oeste` com `pack.mcmeta` na raiz e instale o ZIP em `world/datapacks/`. A migração roda uma vez e confere os PCs e curadores nas novas posições.
+
+## Skins do comerciante e do banqueiro
+
+O visual dos dois NPCs usa o pacote de recursos que o launcher instala no cliente. Faça backup do mundo parado e substitua os ZIPs `nightmare-rancho` e `nightmare-banco` por pacotes montados a partir dos respectivos diretórios em `datapacks/`, com `pack.mcmeta` na raiz. Os NPCs existentes usam seus IDs de classe originais e carregam os visuais correspondentes ao reiniciar.

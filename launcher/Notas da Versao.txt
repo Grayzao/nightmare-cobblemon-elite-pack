@@ -1,6 +1,7 @@
-BETA 4 · NIGHTMARE COBBLEMON
+BETA 5 · NIGHTMARE COBBLEMON
 
 CIDADE DE TESTE
+• Comerciante do Rancho e Banqueiro do Porto ganharam visuais próprios. O launcher ativa o pacote de recursos na preparação do jogo.
 • Rancho Pokémon ao sul do warp oeste. O comerciante abre uma vitrine com os ícones do bloco de rancho, Destiny Knot, Everstone e dos seis itens Power.
 • Banco Pokémon no warp norte. Use /warp tp norte, coloque o Pokémon no sexto espaço da equipe e fale com o banqueiro para consultar a oferta.
 • A venda de teste paga 50 na moeda do servidor após confirmação.
