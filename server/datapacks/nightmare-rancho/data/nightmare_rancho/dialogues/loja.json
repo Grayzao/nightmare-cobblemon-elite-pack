@@ -1,0 +1,204 @@
+{
+  "speakers": {
+    "rancho": {
+      "name": "Comerciante do Rancho",
+      "face": "q.npc.face(false);"
+    }
+  },
+  "pages": [
+    {
+      "id": "inicio",
+      "speaker": "rancho",
+      "lines": [
+        "Bem-vindo ao Rancho Pokémon. Aqui você encontra os materiais para montar sua criação."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Rancho e itens de criação",
+            "value": "basicos",
+            "action": "q.dialogue.set_page('basicos');"
+          },
+          {
+            "text": "Itens Power — PS e atributos físicos",
+            "value": "power_fis",
+            "action": "q.dialogue.set_page('power_fis');"
+          },
+          {
+            "text": "Itens Power — especiais e Velocidade",
+            "value": "power_esp",
+            "action": "q.dialogue.set_page('power_esp');"
+          },
+          {
+            "text": "Sair",
+            "value": "sair",
+            "action": "q.dialogue.close();"
+          }
+        ]
+      }
+    },
+    {
+      "id": "basicos",
+      "speaker": "rancho",
+      "lines": [
+        "Materiais de criação",
+        "Preços em dólares do servidor."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Bloco de rancho — 250",
+            "value": "pasture",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:pasture', 250, 'Bloco de rancho');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Destiny Knot — 150",
+            "value": "destiny_knot",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:destiny_knot', 150, 'Destiny Knot');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Everstone — 75",
+            "value": "everstone",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:everstone', 75, 'Everstone');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Voltar",
+            "value": "voltar",
+            "action": "q.dialogue.set_page('inicio');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "power_fis",
+      "speaker": "rancho",
+      "lines": [
+        "Itens Power de PS, Ataque e Defesa",
+        "Preços em dólares do servidor."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Power Weight (PS) — 100",
+            "value": "power_weight",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:power_weight', 100, 'Power Weight (PS)');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Power Bracer (Ataque) — 100",
+            "value": "power_bracer",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:power_bracer', 100, 'Power Bracer (Ataque)');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Power Belt (Defesa) — 100",
+            "value": "power_belt",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:power_belt', 100, 'Power Belt (Defesa)');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Voltar",
+            "value": "voltar",
+            "action": "q.dialogue.set_page('inicio');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "power_esp",
+      "speaker": "rancho",
+      "lines": [
+        "Itens Power de Ataque Especial, Defesa Especial e Velocidade",
+        "Preços em dólares do servidor."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Power Lens (At. Esp.) — 100",
+            "value": "power_lens",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:power_lens', 100, 'Power Lens (At. Esp.)');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Power Band (Def. Esp.) — 100",
+            "value": "power_band",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:power_band', 100, 'Power Band (Def. Esp.)');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Power Anklet (Vel.) — 100",
+            "value": "power_anklet",
+            "action": [
+              "q.run_script('nightmare_rancho:cotacao', 'cobblemon:power_anklet', 100, 'Power Anklet (Vel.)');",
+              "q.dialogue.set_page('confirmar');"
+            ]
+          },
+          {
+            "text": "Voltar",
+            "value": "voltar",
+            "action": "q.dialogue.set_page('inicio');"
+          }
+        ]
+      }
+    },
+    {
+      "id": "confirmar",
+      "speaker": "rancho",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "t.state = q.player.data(); return t.state.nm_rancho_nome + ' por ' + q.to_string(t.state.nm_rancho_preco) + ' dólares?';"
+        }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Comprar 1 unidade",
+            "value": "comprar",
+            "action": [
+              "q.run_script('nightmare_rancho:comprar');",
+              "q.dialogue.set_page('inicio');"
+            ]
+          },
+          {
+            "text": "Cancelar",
+            "value": "cancelar",
+            "action": [
+              "t.state = q.player.data(); t.state.nm_rancho_item = '';",
+              "q.dialogue.set_page('inicio');"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

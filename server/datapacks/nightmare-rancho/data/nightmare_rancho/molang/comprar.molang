@@ -1,0 +1,29 @@
+t.state = q.player.data();
+t.item = t.state.nm_rancho_item;
+t.preco = t.state.nm_rancho_preco;
+t.nome = t.state.nm_rancho_nome;
+t.validade = t.state.nm_rancho_validade;
+t.state.nm_rancho_item = '';
+(q.is_blank(t.item) || t.preco <= 0 || q.system_time_millis() > t.validade || q.player.distance_to_pos(124.5, 71, 539.5) > 10) ? {
+    q.player.tell('Peça uma nova cotação ao comerciante.');
+    return 0;
+};
+!q.player.has_inventory_space() ? {
+    q.player.tell('Libere um espaço no inventário antes de comprar.');
+    return 0;
+};
+t.economia = q.player.economy();
+!t.economia.withdraw('impactor', t.preco, 'impactor:dollars') ? {
+    q.player.tell('O pagamento não foi autorizado. Confira seu saldo.');
+    return 0;
+};
+!q.player.give_item(t.item) ? {
+    !t.economia.deposit('impactor', t.preco, 'impactor:dollars') ? {
+        q.print('[Rancho Pokemon] Estorno pendente: ' + q.player.uuid() + ' / ' + t.item + ' / ' + q.to_string(t.preco));
+    };
+    q.player.tell('A compra foi cancelada porque o item não pôde ser entregue.');
+    return 0;
+};
+q.print('[Rancho Pokemon] Compra confirmada: ' + t.item + ' / ' + q.to_string(t.preco));
+q.player.tell('Você comprou ' + t.nome + ' por ' + q.to_string(t.preco) + ' dólares.');
+return 1;

@@ -1,0 +1,6 @@
+t.state = q.player.data();
+t.state.nm_rancho_item = c.arg_1;
+t.state.nm_rancho_preco = c.arg_2;
+t.state.nm_rancho_nome = c.arg_3;
+t.state.nm_rancho_validade = q.system_time_millis() + 60000;
+return 1;
