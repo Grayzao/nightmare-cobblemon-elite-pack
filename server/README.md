@@ -35,3 +35,5 @@ Com o servidor parado e o mundo salvo em backup, compacte `datapacks/nightmare-s
 ## Skins do comerciante e do banqueiro
 
 O visual dos dois NPCs usa o pacote de recursos que o launcher instala no cliente. Faça backup do mundo parado e substitua os ZIPs `nightmare-rancho` e `nightmare-banco` por pacotes montados a partir dos respectivos diretórios em `datapacks/`, com `pack.mcmeta` na raiz. Os NPCs existentes usam seus IDs de classe originais e carregam os visuais correspondentes ao reiniciar.
+
+As texturas selecionadas são a [skin da fazendeira](https://pt-br.namemc.com/skin/84e95aed3b78e1a4) e a [skin do banqueiro](https://pt-br.namemc.com/skin/c79dcd3943abbb62). Uma troca só de textura ou modelo do pacote pode ser feita pelo launcher com o servidor ligado.
