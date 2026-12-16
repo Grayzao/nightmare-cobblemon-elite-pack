@@ -1,0 +1,1 @@
+{"names":["Comerciante do Rancho"],"hitbox":"player","canDespawn":false,"battleConfiguration":{"canChallenge":false},"interaction":{"type":"dialogue","dialogue":"nightmare_rancho:loja"}}

@@ -1,6 +1,7 @@
-BETA 2 · NIGHTMARE COBBLEMON
+BETA 3 · NIGHTMARE COBBLEMON
 
 CIDADE DE TESTE
+• Rancho Pokémon ao sul do warp oeste. O comerciante vende bloco de rancho, Destiny Knot, Everstone e os seis itens Power.
 • Banco Pokémon no warp norte. Use /warp tp norte, coloque o Pokémon no sexto espaço da equipe e fale com o banqueiro para consultar a oferta.
 • A venda de teste paga 50 na moeda do servidor após confirmação.
 
