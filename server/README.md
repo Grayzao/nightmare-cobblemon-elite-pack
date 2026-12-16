@@ -15,7 +15,7 @@ O pacote é instalado do lado do servidor. O launcher usa o mesmo perfil Fabric 
 
 ## Rancho Pokémon
 
-O rancho fica ao sul do warp oeste. A loja usa a mesma integração de economia do Banco Pokémon. Compacte `datapacks/nightmare-rancho` com `pack.mcmeta` na raiz e instale o ZIP em `world/datapacks/` com o servidor parado. A construção e o comerciante são criados uma vez no mapa de teste.
+O rancho fica ao sul do warp oeste. A loja usa a mesma conta Impactor do Banco Pokémon. Com o servidor parado, instale o JAR indicado em [rancho-dependencies.json](rancho-dependencies.json) e copie [config/cobbled_market](config/cobbled_market/) para `config/`. Compacte `datapacks/nightmare-rancho` com `pack.mcmeta` na raiz e instale o ZIP em `world/datapacks/`. Em uma cidade já construída, substitua o ZIP anterior do rancho. A construção e o comerciante são criados uma vez no mapa de teste.
 
 | Produto | Preço em dólares do Impactor |
 | --- | ---: |
@@ -24,4 +24,4 @@ O rancho fica ao sul do warp oeste. A loja usa a mesma integração de economia 
 | Everstone | 75 |
 | Power Weight, Power Bracer, Power Belt, Power Lens, Power Band ou Power Anklet | 100 cada |
 
-O comerciante mostra o preço antes da confirmação e entrega uma unidade por compra. O prédio funciona como loja e não inclui blocos de pasto instalados.
+O botão **Ver produtos** abre a vitrine com os ícones reais. Selecione um item para ver o preço e confirmar a compra de uma unidade. O prédio funciona como loja e não inclui blocos de pasto instalados.

@@ -1,0 +1,27 @@
+[server]
+currencyProvider = "IMPACTOR"
+currencyId = "impactor:dollars"
+currencyDisplayName = "dólares"
+shops = []
+
+[server.menu]
+backgroundItemId = "minecraft:purple_stained_glass_pane"
+currencyText = "Saldo: %balance% %currency%"
+pageIndicatorText = "Página %current%/%total%"
+navBackText = "Voltar à vitrine"
+navPrevText = "Anterior"
+navNextText = "Próxima"
+shopItemLoreLn1 = "Quantidade: %quantity%"
+shopItemLoreLn2 = "Preço: %price% %currency%"
+shopItemLoreLn3 = "Clique para confirmar a compra"
+shopOptionsLoreLn1 = "Uma unidade por compra"
+shopOptionsLoreLn2 = "Clique para ver o preço"
+purchaseOptionsTitle = "Confirmar compra — %item%"
+navBackToShopText = "Voltar ao %shop%"
+errorUnknownShop = "Esta vitrine não está disponível."
+
+[server.messages]
+notEnoughFunds = "Você não tem %s suficientes. A compra custa %d %s."
+withdrawError = "O pagamento falhou. Tente novamente."
+purchaseSuccess = "Você comprou %d × %s por %d %s."
+purchaseFailure = "A compra falhou. Tente novamente."
