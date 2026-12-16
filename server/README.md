@@ -25,3 +25,9 @@ O rancho fica ao sul do warp oeste. A loja usa a mesma conta Impactor do Banco P
 | Power Weight, Power Bracer, Power Belt, Power Lens, Power Band ou Power Anklet | 100 cada |
 
 O botão **Ver produtos** abre a vitrine com os ícones reais. Selecione um item para ver o preço e confirmar a compra de uma unidade. O prédio funciona como loja e não inclui blocos de pasto instalados.
+
+## Simetria do warp oeste
+
+No mapa de teste com o Centro Pokémon e o Rancho já construídos, o datapack `nightmare-simetria-oeste` move o Centro seis blocos ao norte. As duas fachadas ficam a 13 blocos do centro da plataforma e os acessos têm a mesma largura, com faixas de cobre e luminárias espelhadas.
+
+Com o servidor parado e o mundo salvo em backup, compacte `datapacks/nightmare-simetria-oeste` com `pack.mcmeta` na raiz e instale o ZIP em `world/datapacks/`. A migração roda uma vez e confere os PCs e curadores nas novas posições.
