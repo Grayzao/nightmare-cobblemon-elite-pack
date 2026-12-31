@@ -1,0 +1,56 @@
+shopName = "Rancho Pokémon"
+shopIcon = "cobblemon:pasture"
+
+[[entries]]
+itemId = "cobblemon:pasture"
+[[entries.options]]
+price = 250
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:destiny_knot"
+[[entries.options]]
+price = 150
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:everstone"
+[[entries.options]]
+price = 75
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:power_weight"
+[[entries.options]]
+price = 100
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:power_bracer"
+[[entries.options]]
+price = 100
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:power_belt"
+[[entries.options]]
+price = 100
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:power_lens"
+[[entries.options]]
+price = 100
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:power_band"
+[[entries.options]]
+price = 100
+quantity = 1
+
+[[entries]]
+itemId = "cobblemon:power_anklet"
+[[entries.options]]
+price = 100
+quantity = 1

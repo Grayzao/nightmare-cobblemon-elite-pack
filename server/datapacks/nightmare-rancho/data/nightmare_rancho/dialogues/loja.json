@@ -1,0 +1,36 @@
+{
+  "speakers": {
+    "rancho": {
+      "name": "Comerciante do Rancho",
+      "face": "q.npc.face(false);"
+    }
+  },
+  "pages": [
+    {
+      "id": "inicio",
+      "speaker": "rancho",
+      "lines": [
+        "Bem-vindo ao Rancho Pokémon! Abra a vitrine para ver os itens de criação e seus preços."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Ver produtos",
+            "value": "vitrine",
+            "action": [
+              "q.dialogue.close();",
+              "t.market = q.player.market(); t.market.open('nightmare_rancho');"
+            ]
+          },
+          {
+            "text": "Sair",
+            "value": "sair",
+            "action": "q.dialogue.close();"
+          }
+        ]
+      }
+    }
+  ]
+}

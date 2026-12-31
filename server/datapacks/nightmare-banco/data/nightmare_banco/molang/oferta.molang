@@ -1,0 +1,10 @@
+t.state = q.player.data();
+t.state.nm_bank_quote = '';
+!q.run_script('nightmare_banco:validar') ? { return 0; };
+t.party = q.player.party();
+t.pokemon = t.party.get_pokemon(5);
+t.species = t.pokemon.species();
+t.state.nm_bank_quote = t.pokemon.id();
+t.state.nm_bank_expires = q.system_time_millis() + 60000;
+t.state.nm_bank_label = t.species.name() + ' (Nv. ' + q.to_string(t.pokemon.level()) + ')';
+return 1;

@@ -1,0 +1,21 @@
+BETA 6 · NIGHTMARE COBBLEMON
+
+CIDADE DE TESTE
+• A fazendeira do Rancho e o Banqueiro do Porto usam as skins escolhidas no NameMC. O launcher ativa o pacote de recursos na preparação do jogo.
+• Rancho Pokémon ao sul do warp oeste. O comerciante abre uma vitrine com os ícones do bloco de rancho, Destiny Knot, Everstone e dos seis itens Power.
+• Banco Pokémon no warp norte. Use /warp tp norte, coloque o Pokémon no sexto espaço da equipe e fale com o banqueiro para consultar a oferta.
+• A venda de teste paga 50 na moeda do servidor após confirmação.
+
+MODPACK
+• Minecraft Java 1.21.1 com Fabric e Cobblemon 1.8.4.
+• Mega Evolução em batalha com Mega Showdown, PokéNav para consultar aparições na região e reprodução com ovos nos pastos via Cobbreeding.
+• Raid Dens adiciona cristais e chefes de raid. JEI facilita a consulta de receitas.
+• Sodium e FerriteCore melhoram o desempenho do cliente. Better Third Person e AmbientSounds trazem câmera em terceira pessoa e sons ambientes.
+
+SERVIDOR DE TESTE
+• Mercado de Pokémon e itens com /gts, missões com /quests e troca surpresa com /wt.
+• Bônus por sequências de capturas e batalhas com Cobblemon Unchained.
+
+MENU DO JOGO · PERFIL DE TESTE LOCAL
+• Menu principal com Giratina, vitrais fantasma e o título Nightmare Cobblemon Elite Group.
+• Fundo com vitrais escurecidos e centro livre nas telas Criar novo mundo e Multijogador.
